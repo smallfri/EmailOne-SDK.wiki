@@ -8,3 +8,4 @@
    * [Update List](https://github.com/smallfri/EmailOne-SDK/wiki/Update-List)
    * [Subscribers](https://github.com/smallfri/EmailOne-SDK/wiki/List-Subscribers)
    * [List Segments](https://github.com/smallfri/EmailOne-SDK/wiki/List-Segments)
+   * [List Fields](https://github.com/smallfri/EmailOne-SDK/wiki/List-Fields)

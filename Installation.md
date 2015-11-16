@@ -1,7 +1,5 @@
 # Installation
 
-## Getting Started
-
 1. To get started, download this SDK and upload it to your server.
 2. Open the file /examples/setup.php.
 3. In the following code, insert your public and private api key, available [here](http://www.emailone.net/customers/api-keys/index)

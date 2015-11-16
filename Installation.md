@@ -1,9 +1,5 @@
 # Installation
 
-# EmailONE sdk
-
-The EmailOne SDK for php enables developers to easily work with EmailOne.
-
 ## Getting Started
 
 1. To get started, download this SDK and upload it to your server.

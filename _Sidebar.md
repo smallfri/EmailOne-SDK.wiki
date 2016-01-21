@@ -5,6 +5,8 @@
    * [Campaigns](https://github.com/smallfri/EmailOne-SDK/wiki/Campaigns)
    * [List](https://github.com/smallfri/EmailOne-SDK/wiki/Lists)
    * [Update List](https://github.com/smallfri/EmailOne-SDK/wiki/Update%20List)
+   * [Create List](https://github.com/smallfri/EmailOne-SDK/wiki/Create%20List)
+
    * [Templates](https://github.com/smallfri/EmailOne-SDK/wiki/templates)
    * [Transactional Email](https://github.com/smallfri/EmailOne-SDK/wiki/emails)
 

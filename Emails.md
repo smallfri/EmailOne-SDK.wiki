@@ -1,3 +1,4 @@
+```
 // require the setup which has registered the autoloader
 require_once dirname(__FILE__) . '/setup.php';
 
@@ -54,3 +55,4 @@ $response = $endpoint->create(array(
 echo '<hr /><pre>';
 print_r($response->body);
 echo '</pre>';
+```

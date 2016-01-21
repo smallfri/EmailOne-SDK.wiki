@@ -4,4 +4,6 @@
 * [Code Samples](https://github.com/smallfri/EmailOne-SDK/wiki/Samples)
    * [Campaigns](https://github.com/smallfri/EmailOne-SDK/wiki/Campaigns)
    * [List](https://github.com/smallfri/EmailOne-SDK/wiki/Lists)
+   * [Transactional Email](https://github.com/smallfri/EmailOne-SDK/wiki/emails)
+
   
